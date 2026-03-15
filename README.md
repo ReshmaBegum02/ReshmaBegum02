@@ -1,6 +1,6 @@
 # Hi 👋 I'm Reshma
 
-Aspiring Data Analyst passionate about transforming raw data into meaningful insights.  
+Aspiring Data Analyst Fresher passionate about transforming raw data into meaningful insights.  
 Skilled in SQL, Python, Excel, Power BI, and Tableau with hands-on experience in data analysis, visualization, and dashboard creation.
 
 
