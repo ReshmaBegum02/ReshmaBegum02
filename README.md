@@ -3,7 +3,7 @@
 💼 Aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven decision making.
 
 ## 🔧 Technical Skills
----
+
 • SQL  
 • Python (Pandas, NumPy, Matplotlib, Seaborn)  
 • Microsoft Excel  
@@ -14,7 +14,7 @@
 • Exploratory Data Analysis  
 
 ## 📊 Data Analyst Projects
----
+
 ### 🛒 E-commerce Sales Data Analysis (SQL)
 🔗 https://github.com/ReshmaBegum02/ecommerce-sql-analysis  
 Analyzed 10K+ e-commerce sales records using SQL (joins, aggregations, filtering) to identify revenue trends, top-performing products, and customer behavior.
@@ -36,14 +36,14 @@ Created interactive dashboards using DAX, Power Query, and KPIs to analyze super
 Built an interactive Tableau dashboard to analyze coffee store sales and profit trends with filters and insights.
 
 ## 🎯 Career Objective
----
+
 Seeking an entry-level Data Analyst role where I can apply my analytical and visualization skills to solve real-world business problems.
 
 ## 📫 Connect With Me
----
+
 🔗 LinkedIn  
 https://www.linkedin.com/in/dudekula-reshma-7521223b5/
-
+---
 📧 Email  
 reshmabegum0217@gmail.com
 
