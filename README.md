@@ -41,9 +41,11 @@ Seeking an entry-level Data Analyst role where I can apply my analytical and vis
 
 ## 📫 Connect With Me
 
-🔗 LinkedIn  
+🔗 LinkedIn 
+
 https://www.linkedin.com/in/dudekula-reshma-7521223b5/
 ---
 📧 Email  
+
 reshmabegum0217@gmail.com
 
